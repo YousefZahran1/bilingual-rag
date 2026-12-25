@@ -4,6 +4,14 @@
 
 A bilingual Arabic/English retrieval-augmented generation (RAG) system built for Saudi healthcare and insurance documents that arrive in Arabic, English, or mixed script. It uses `multilingual-e5` embeddings for dense retrieval, a hybrid BM25 + dense pipeline with cross-encoder reranking, and answers in whichever language you ask in, with citations to the source passages. Built to demonstrate a production-flavoured RAG pipeline end-to-end — not a toy notebook.
 
+## Screenshots
+
+| English | Arabic |
+|---|---|
+| ![English question answered with citations](docs/screenshots/english-answer.png) | ![Arabic question answered with citations](docs/screenshots/arabic-answer.png) |
+
+Taken with the Quick start setup below: the sample documents and the default `mock` provider, which shows the best matching passage. Set `LLM_PROVIDER` and an API key for written answers.
+
 ## What it does
 
 - Ingests Arabic, English, or mixed-script documents and chunks them with a token-aware chunker, calibrated to the real `multilingual-e5` tokenizer (see `docs/TOKENIZATION.md`).
